@@ -7,3 +7,7 @@ EGEC 450 Course: In this course, we are learning interfacing techniques based on
 
 ## Lab 3: Interrupt-Driven Stopwatch
 ![Interrupt-Driven Stopwatch Board](images/stopwatch_board.png)
+
+## Lab 4: Digital Piano using a Digital-to-Analog Converter (DAC)
+![Digital Piano Board](images/piano_board.png)
+![Digital Piano Waveform](images/example_waveform.png)
