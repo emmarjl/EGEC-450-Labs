@@ -23,6 +23,9 @@ Example Waveform:
 ![Digital Piano Waveform](images/example_waveform.png)
 
 ## Lab 5: Temperature Acquisition System using the ADC & Seven-Segment Display
+
+![Temperature Acquisition System](images/lab5,6.png)
+
 ## Lab 6: Temperature Acquisition System using the Blynk IoT Environment
 
 ![Temperature Acquisition System](images/lab5,6.png)
